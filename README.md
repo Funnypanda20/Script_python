@@ -4,7 +4,7 @@
 
 Скрипт принимает заявки, проверяет гарантию и сервисные контракты, принимает решение по понятным правилам, резервирует замену на складе, контролирует SLA и сроки возврата неисправных устройств, рассылает письма клиентам и считает KPI. Без внешних зависимостей: только стандартная библиотека Python.
 
-📄 Описание процесса, схемы, SLA, RACI и KPI: **[docs/business_process.md](docs/business_process.md)**
+Описание процесса, схемы, SLA, RACI и KPI: docs/business_process.md
 
 ## Быстрый старт
 
@@ -93,37 +93,5 @@ rma_automation/
   notifications.py  шаблоны писем клиенту
   storage.py        JSON-хранилище
   models.py, config.py, errors.py, utils.py
-tests/              pytest (41 тест)
 docs/               описание бизнес-процесса
-examples/demo.sh    сквозной демо-сценарий
 ```
-
-## Публикация на GitHub
-
-```bash
-cd rma-automation
-git init -b main
-git add .
-git commit -m "Initial commit: RMA automation for vendor tech support"
-
-# вариант 1: GitHub CLI
-gh repo create rma-automation --public --source=. --remote=origin --push
-
-# вариант 2: вручную (создайте пустой репозиторий на github.com)
-git remote add origin https://github.com/<your-user>/rma-automation.git
-git push -u origin main
-```
-
-После пуша GitHub Actions автоматически запустит тесты (`.github/workflows/ci.yml`), а схемы в `docs/business_process.md` отрисуются как диаграммы.
-
-## Ограничения и дальнейшее развитие
-
-- Письма пишутся в файлы: для реальной рассылки замените `FileNotifier` на SMTP-отправку.
-- Хранилище JSON подходит для одного пользователя; для команды перейдите на SQLite/PostgreSQL (интерфейс `JsonStore` изолирован).
-- Справочники читаются из CSV: подключите ERP/CRM/склад через API по тому же интерфейсу `Catalog`.
-- Праздничные календари в SLA не учитываются.
-- Интеграция с тикет-системой (Jira, ServiceNow, Zendesk): создание RMA из тикета и обратная запись статуса.
-
-## Лицензия
-
-MIT, см. [LICENSE](LICENSE).
