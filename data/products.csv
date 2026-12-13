@@ -1,0 +1,6 @@
+product_id,name,category,base_warranty_months,end_of_support,stock_qty
+P-SW48,Switch SW-48,network,36,,5
+P-RT10,Router RT-10,network,24,2026-06-30,2
+P-SRV2U,Server SRV-2U,server,36,,1
+P-AP6,Wi-Fi Access Point AP-6,network,12,,0
+P-STG12,Storage Array STG-12,storage,36,,3

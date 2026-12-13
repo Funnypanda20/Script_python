@@ -1,0 +1,46 @@
+{
+  "serial_pattern": "^[A-Z0-9]{8,16}$",
+  "min_description_length": 10,
+  "allowed_reasons": [
+    "hardware_failure",
+    "dead_on_arrival",
+    "power_failure",
+    "performance_degradation",
+    "physical_damage",
+    "liquid_damage",
+    "unauthorized_modification"
+  ],
+  "excluded_reasons": [
+    "physical_damage",
+    "liquid_damage",
+    "unauthorized_modification"
+  ],
+  "doa_days": 30,
+  "repeat_rma_limit": 2,
+  "repeat_window_days": 365,
+  "advance_service_levels": [
+    "NBD",
+    "4H"
+  ],
+  "manual_review_sla_hours": {
+    "4H": 2,
+    "NBD": 8,
+    "BASIC": 24
+  },
+  "ship_sla": {
+    "4H": {
+      "hours": 4
+    },
+    "NBD": {
+      "business_days": 1
+    },
+    "BASIC": {
+      "business_days": 5
+    }
+  },
+  "return_deadline_days": 30,
+  "return_reminder_days": [
+    14,
+    25
+  ]
+}

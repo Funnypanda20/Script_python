@@ -1,0 +1,11 @@
+serial,reason,description,contact_email,ship_to
+SW48A0001234,hardware_failure,"Порты 1-24 не поднимаются, перезагрузка и замена БП не помогли, в логах PHY error",noc@alpha-telecom.example,"Вена, Ринг 1, склад"
+SW48A0001235,power_failure,"Коммутатор не включается, индикатор питания не горит, проверено на другой розетке и кабеле",it@beta-soft.example,"Вена, Мариахильферштрассе 10"
+SW48A0001236,hardware_failure,"Периодические перезагрузки раз в час, обновление прошивки не помогло",ops@gamma-log.example,"Грац, Гюртель 5"
+RT10B0002001,hardware_failure,"Не загружается, на консоли только ROM-монитор, восстановление образа не помогло",noc@alpha-telecom.example,"Вена, Ринг 1, склад"
+SRV2U0003001,hardware_failure,"Отказ материнской платы: ошибка CPU1 machine check, диагностика пройдена",dc@delta-bank.example,"Линц, Ландштрассе 20"
+SRV2U0003002,hardware_failure,"Два блока питания одновременно сообщают о сбое, на другом шасси работают нормально",dc@delta-bank.example,"Линц, Ландштрассе 20"
+AP6C0004001,dead_on_arrival,"Новая точка доступа не включается при питании по PoE, проверены 2 порта коммутатора",it@epsilon.example,"Зальцбург, Гетрайдегассе 3"
+STG12D0005001,liquid_damage,"На контроллере обнаружены следы жидкости после протечки кровли",it@zeta-media.example,"Инсбрук, Максимилианштрассе 7"
+XX99ZZ12345,hardware_failure,"Устройство не включается, серийный номер с наклейки",user@example.com,"Вена, Кернтнерштрассе 1"
+SW48A0001234,hardware_failure,коротко,noc@alpha-telecom.example,"Вена"
